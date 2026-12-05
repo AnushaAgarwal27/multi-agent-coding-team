@@ -91,7 +91,3 @@ The Tester writes tests from the problem description only, so its tests aren't b
 ## A note on the sandbox
 
 `sandbox.py` runs generated code in a separate Python process with timeouts: 3 seconds per test and 30 seconds per run. The per-test limit only works on macOS/Linux. This catches crashes and infinite loops. It is not real security isolation. The code runs as your user, so it can read your files, use the network and see your environment variables (including your API key). That's fine for running model-generated benchmark solutions on your own machine. Don't use it for untrusted code without a container or VM.
-
-## AI use
-
-I used AI assistants during development, mainly to help write code and documentation. I designed the system and the experiments, ran the evaluation, and reviewed everything.
